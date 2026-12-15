@@ -24,3 +24,9 @@ python3 build.py   # writes ../index.html and ../institutes/index.html
 ```
 ثم ارفع التغييرات إلى الفرع `main`، ويتحدّث الرابط تلقائيًا خلال دقائق.
 Commit and push to `main`; GitHub Pages republishes within a few minutes.
+
+
+## طلب الالتحاق بالتدريب العملي (رابط منفصل)
+https://itb14.github.io/municipal-training-academy/practical/
+
+المصدر: `source/practical_src.html`

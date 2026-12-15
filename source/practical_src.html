@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<script>try{document.documentElement.dataset.mta=localStorage.getItem('mta-mode')||'light'}catch(e){document.documentElement.dataset.mta='light'}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>طلب الالتحاق بالتدريب العملي · بلدية مدينة العين</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#F4F5F7,#0B141D);--sf:light-dark(#FFFFFF,#111C27);--ink:light-dark(#13212E,#E3E9EF);--mut:light-dark(#5B6673,#93A1AE);--line:light-dark(#DDE1E6,#223140);--pri:light-dark(#0E4A7B,#79AEDD);--tint:light-dark(#F0F2F5,#18222D);--gold:light-dark(#9C7A3C,#C9A45C);--goldt:light-dark(#F5EFE3,#2B2415);--ok:light-dark(#1E6B4B,#5DB98C);--okt:light-dark(#E5F1EB,#14301F);--warn:light-dark(#8F5E12,#D9A757);--warnt:light-dark(#F7EEDD,#35290F);--bad:light-dark(#A61B29,#E8737A);--badt:light-dark(#F8E6E7,#3A171A)}
+[data-mta=dark]{color-scheme:dark!important}[data-mta=light]{color-scheme:light!important}
+*{box-sizing:border-box}html,body{margin:0}
+body{font-family:'IBM Plex Sans Arabic',system-ui,sans-serif;background:var(--bg);color:var(--ink);font-size:15px;line-height:1.6}
+button,input,select,textarea{font:inherit;color:inherit}
+h1,h2,h3,h4{margin:0;line-height:1.35}
+a{color:var(--pri)}
+.top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:14px;flex-wrap:wrap;row-gap:8px;padding:8px max(16px,2vw);background:var(--sf);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:inherit;flex:1 0 auto}
+.brand img{height:42px;width:auto}.brand b{display:block;font-size:16px;color:var(--pri)}.brand small{display:block;font-size:12px;color:var(--mut)}
+.muni{height:44px;width:auto;background:#fff;border-radius:6px;padding:2px 4px}
+.tgs{display:flex;gap:6px}.tg{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 12px;border:1px solid var(--line);border-radius:8px;background:var(--sf);cursor:pointer;font-size:14px}
+.tg svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.8}
+.demo{background:var(--goldt);color:var(--gold);border-bottom:1px solid light-dark(#E8DCC4,#3B321E);font-size:13px;text-align:center;padding:5px 16px}
+main{max-width:980px;margin:0 auto;padding:24px 18px 48px}
+.hero{background:linear-gradient(135deg,#0B2F4E,#0E4A7B);color:#fff;border-radius:16px;padding:28px 28px 26px;margin-bottom:18px;position:relative;overflow:hidden}
+.hero h1{font-size:28px;margin-bottom:8px}.hero p{margin:0 0 18px;color:#D7E3EE;max-width:44em}
+.hero .yr{display:inline-block;background:var(--gold);color:#fff;font-size:13px;font-weight:600;border-radius:4px;padding:2px 10px;margin-bottom:10px}
+.hero .acts{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 18px;border-radius:8px;border:1px solid var(--pri);background:var(--pri);color:#fff;font-weight:600;cursor:pointer;text-decoration:none}
+[data-mta=dark] .btn{color:#0B141D}
+.btn.ghost{background:transparent;color:var(--pri)}.btn.lt{background:#fff;color:#0E4A7B;border-color:#fff}.btn.ol{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn:focus-visible,.tg:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,.lnk:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.pn{background:var(--sf);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.pn h2{font-size:18px;color:var(--pri);margin-bottom:12px}.pn h3{font-size:15px;color:var(--pri);margin-bottom:8px}
+.g{display:grid;gap:16px}.g2{grid-template-columns:repeat(2,minmax(0,1fr))}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:760px){.g2,.g3{grid-template-columns:minmax(0,1fr)}.hero{padding:22px 18px}.hero h1{font-size:23px}}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:10px}.steps li{display:flex;gap:10px;align-items:flex-start}
+.steps b{flex:none;width:28px;height:28px;border-radius:6px;display:grid;place-items:center;background:var(--tint);color:var(--pri);font-size:14px}
+.ul{margin:0;padding-inline-start:20px}.ul li{margin-bottom:4px}
+.note{background:var(--tint);border-inline-start:3px solid var(--pri);border-radius:8px;padding:10px 14px;font-size:14px}
+.note.gold{border-color:var(--gold)}.note.bad{border-color:var(--bad);background:var(--badt)}
+.stp{list-style:none;margin:0 0 18px;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+.stp li{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--mut);padding:7px 8px;border:1px solid var(--line);border-radius:8px;background:var(--sf);min-width:0}
+.stp li span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.stp b{flex:none;width:22px;height:22px;border-radius:4px;display:grid;place-items:center;background:var(--tint);font-size:12px}
+.stp li.on{border-color:var(--gold);color:var(--ink);font-weight:600}.stp li.on b{background:var(--gold);color:#fff}.stp li.done b{background:var(--okt);color:var(--ok)}
+@media(max-width:700px){.stp li span{display:none}.stp li{justify-content:center}.stp li.on span{display:inline}.stp{grid-template-columns:repeat(5,auto);justify-content:start}}
+.fld{display:flex;flex-direction:column;gap:5px;margin-bottom:14px;min-width:0}
+.fld>label,.fld>.lb{font-size:14px;font-weight:600}.req{color:var(--bad);margin-inline-start:3px}
+.hint{font-size:12.5px;color:var(--mut)}
+input[type=text],input[type=email],input[type=tel],input[type=date],select,textarea{width:100%;min-height:44px;border:1px solid var(--line);border-radius:8px;padding:8px 12px;background:var(--sf)}
+textarea{min-height:80px;resize:vertical}
+[aria-invalid=true]{border-color:var(--bad)!important;box-shadow:0 0 0 1px var(--bad)}
+.err{font-size:13px;color:var(--bad);font-weight:500}
+.chk{display:flex;align-items:flex-start;gap:10px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;cursor:pointer;margin-bottom:8px;background:var(--sf)}
+.chk input{width:20px;height:20px;margin:2px 0 0;accent-color:var(--pri);flex:none}
+.opts{display:grid;gap:8px}
+.file{display:flex;align-items:center;gap:10px;flex-wrap:wrap;border:1px dashed var(--line);border-radius:8px;padding:10px 12px;background:var(--tint)}
+.file input{position:absolute;width:1px;height:1px;opacity:0}
+.file .fn{font-size:14px;flex:1;min-width:0;overflow-wrap:anywhere}.file .fn.ok{color:var(--ok);font-weight:600}
+.file label.btn{min-height:38px;padding:0 14px;font-size:14px}
+.esum{border:1px solid var(--bad);background:var(--badt);border-radius:10px;padding:12px 16px;margin-bottom:16px}
+.esum h3{color:var(--bad);font-size:15px;margin-bottom:6px}.esum ul{margin:0;padding-inline-start:20px}.esum a{color:var(--bad)}
+.nav{display:flex;gap:10px;justify-content:space-between;margin-top:6px;flex-wrap:wrap}
+.pledge{counter-reset:p;list-style:none;margin:0 0 14px;padding:0}.pledge li{counter-increment:p;display:flex;gap:10px;margin-bottom:8px;font-size:14.5px}
+.pledge li::before{content:counter(p);flex:none;width:24px;height:24px;border-radius:4px;background:var(--tint);color:var(--pri);display:grid;place-items:center;font-size:13px;font-weight:600}
+.sum{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 18px}.sum div{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid var(--line);padding:7px 0;font-size:14px}
+.sum span{color:var(--mut)}.sum b{text-align:end;overflow-wrap:anywhere}
+@media(max-width:700px){.sum{grid-template-columns:minmax(0,1fr)}}
+.ref{font-size:28px;font-weight:700;letter-spacing:.04em;color:var(--pri);direction:ltr;text-align:center;background:var(--tint);border-radius:10px;padding:12px;margin:12px 0}
+.ok-ic{width:60px;height:60px;border-radius:50%;background:var(--okt);color:var(--ok);display:grid;place-items:center;margin:0 auto 10px}.ok-ic svg{width:30px;height:30px;fill:none;stroke:currentColor;stroke-width:2.4}
+.chip{display:inline-block;font-size:12.5px;font-weight:600;border-radius:4px;padding:2px 9px;background:var(--tint);color:var(--mut)}
+.chip.ok{background:var(--okt);color:var(--ok)}.chip.warn{background:var(--warnt);color:var(--warn)}.chip.bad{background:var(--badt);color:var(--bad)}
+.tl{list-style:none;margin:0;padding:0}.tl li{display:flex;gap:12px;padding-bottom:16px;position:relative}
+.tl li::after{content:"";position:absolute;inset-inline-start:13px;top:30px;bottom:2px;width:2px;background:var(--line)}.tl li:last-child::after{display:none}
+.tl i{flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--tint);color:var(--mut);font-style:normal;font-size:13px;font-weight:700;border:2px solid var(--line);z-index:1}
+.tl li.done i{background:var(--ok);border-color:var(--ok);color:#fff}.tl li.cur i{background:var(--gold);border-color:var(--gold);color:#fff}.tl li.bad i{background:var(--bad);border-color:var(--bad);color:#fff}
+.tl strong{display:block}.tl small{color:var(--mut);font-size:13px}
+.lnk{background:none;border:0;padding:0;color:var(--pri);text-decoration:underline;cursor:pointer;font-weight:500}
+.ierr{color:var(--bad);font-size:14px;margin:0 0 10px}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%) translateY(20px);opacity:0;background:#13212E;color:#fff;padding:10px 18px;border-radius:8px;font-size:14px;transition:.25s;z-index:50;pointer-events:none;max-width:90vw;text-align:center}
+.toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+footer{text-align:center;color:var(--mut);font-size:13px;padding:10px 16px 28px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media(max-width:600px){.brand small{display:none}.muni{height:36px}.tg .tl2{display:none}}
+</style>
+</head>
+<body>
+<header class="top">
+ <a class="brand" href="#home"><img src="__MARK__" alt=""><span><b id="brandN">أكاديمية التدريب البلدي</b><small id="brandS">Municipal Training Academy</small></span></a>
+ <img class="muni" src="__MUNI__" alt="دائرة البلديات والنقل - بلدية مدينة العين" id="muniImg">
+ <div class="tgs"><button class="tg" id="langBtn"></button><button class="tg" id="themeBtn"></button></div>
+</header>
+<div class="demo" id="demoBar"></div>
+<main id="main" tabindex="-1"></main>
+<footer id="foot"></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+const $=s=>document.querySelector(s);
+const S={lang:'ar',step:0,f:{},files:{},errs:{},tr:{}};
+try{S.lang=localStorage.getItem('mta-lang')=='en'?'en':'ar'}catch(e){}
+const T=(a,e)=>S.lang=='en'?e:a;
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove('on'),3200)};
+const TODAY='2026-12-15';
+const MON=[['يناير','January'],['فبراير','February'],['مارس','March'],['أبريل','April'],['مايو','May'],['يونيو','June'],['يوليو','July'],['أغسطس','August'],['سبتمبر','September'],['أكتوبر','October'],['نوفمبر','November'],['ديسمبر','December']];
+const fmtD=v=>{if(!v)return '—';const [y,m,d]=v.split('-');return +d+' '+T(MON[+m-1][0],MON[+m-1][1])+' '+y};
+
+/* ---------- lists ---------- */
+const NAT=[['الإمارات','United Arab Emirates'],['السعودية','Saudi Arabia'],['عُمان','Oman'],['البحرين','Bahrain'],['الكويت','Kuwait'],['قطر','Qatar'],['مصر','Egypt'],['الأردن','Jordan'],['سوريا','Syria'],['لبنان','Lebanon'],['فلسطين','Palestine'],['السودان','Sudan'],['اليمن','Yemen'],['المغرب','Morocco'],['الهند','India'],['باكستان','Pakistan'],['الفلبين','Philippines'],['أخرى','Other']];
+const AREA=[['الجيمي','Al Jimi'],['المويجعي','Al Muwaiji'],['الهيلي','Hili'],['المقام','Al Maqam'],['زاخر','Zakher'],['الطوية','Al Towayya'],['الفوعة','Al Foah'],['الصاروج','Al Sarooj'],['القطارة','Al Qattara'],['المسعودي','Al Masoudi'],['الخبيصي','Al Khabisi'],['الجاهلي','Al Jahili'],['الماطوع','Al Mutawaa'],['العامرة','Al Amerah'],['عشارج','Asharej'],['المنطقة الصناعية','Industrial Area'],['خارج مدينة العين','Outside Al Ain']];
+const INST=[['جامعة الإمارات العربية المتحدة','United Arab Emirates University'],['جامعة العين','Al Ain University'],['جامعة أبوظبي','Abu Dhabi University'],['كليات التقنية العليا','Higher Colleges of Technology'],['جامعة خليفة','Khalifa University'],['جامعة زايد','Zayed University'],['جامعة السوربون أبوظبي','Sorbonne University Abu Dhabi'],['معهد التكنولوجيا التطبيقية','Institute of Applied Technology'],['أخرى','Other']];
+const SPEC=[['الهندسة المدنية','Civil engineering'],['الهندسة المعمارية','Architecture'],['التخطيط العمراني','Urban planning'],['الهندسة البيئية','Environmental engineering'],['الهندسة الكهربائية','Electrical engineering'],['علوم الحاسوب','Computer science'],['نظم المعلومات','Information systems'],['إدارة الأعمال','Business administration'],['المحاسبة','Accounting'],['الموارد البشرية','Human resources'],['القانون','Law'],['الصحة العامة','Public health'],['الإعلام والاتصال','Media and communication'],['أخرى','Other']];
+const TYPES=[['متطلب جامعي (التدريب العملي)','University requirement (practical training)'],['متطلب جامعي (تطوعي – رسمي)','University requirement (volunteer – formal)']];
+const PLEDGE=[['سياسة وإجراءات الجهة مع المحافظة على جميع أصولها التي بحوزتي، وأكون مسؤولًا عنها.','The organisation’s policies and procedures, preserving all assets in my custody, for which I am responsible.'],['الحضور وعدم ترك التدريب خلال المدة المقررة، للوصول إلى المستوى التأهيلي المطلوب، وأن أبذل جهدي لاجتياز التدريب بنجاح.','Attending and not leaving the training during the set period, to reach the required qualification level, and doing my best to pass the training successfully.'],['أداء كافة المهام والواجبات الموكلة إليّ خلال فترة التدريب.','Performing all tasks and duties assigned to me during the training period.'],['اتباع قواعد السلوك الوظيفي في الجهة، وتنفيذ أوامر وتعليمات مسؤولي المباشر في العمل، وألا أرتكب أي مخالفة تتنافى مع الأنظمة المعمول بها.','Following the organisation’s code of conduct, carrying out the orders and instructions of my direct supervisor, and committing no violation of the regulations in force.'],['أن أكون حسن السيرة ومحافظًا على سمعة الدائرة.','Being of good conduct and protecting the department’s reputation.'],['المحافظة على جميع الأسرار المهنية المتعلقة بالعمل، وكافة الأسرار الأخرى التي من شأن إفشائها الإضرار بمصلحة الجهة.','Keeping all professional work secrets, and any other secrets whose disclosure could harm the organisation.'],['أؤكد أنني على دراية ومعرفة تامة بأن انضمامي للبرنامج التدريبي لا يُلزم الدائرة بتوظيفي لديها.','I confirm that I fully understand that joining the training programme does not oblige the department to employ me.']];
+const opt=(L,v,ph)=>`<option value="">${ph}</option>`+L.map((x,i)=>`<option value="${i}" ${String(v)===String(i)?'selected':''}>${T(x[0],x[1])}</option>`).join('');
+
+/* ---------- form definition ---------- */
+const STEPS=[['بيانات الطالب','Student details'],['البيانات الأكاديمية','Academic details'],['بيانات التدريب','Training details'],['المرفقات','Attachments'],['الإقرار والإرسال','Pledge and submit']];
+const isUAE=()=>S.f.nat==='0';
+const FILES=()=>[['intro','وثيقة التعارف المرسلة عبر الإيميل','Introduction letter sent by email',1,'.pdf,.doc,.docx,.jpg,.jpeg,.png',''],['passport','صورة جواز السفر','Passport copy',1,'.pdf,.jpg,.jpeg,.png',''],['eid','بطاقة الهوية الإماراتية (الوجهان)','Emirates ID (both sides)',1,'.pdf,.jpg,.jpeg,.png',''],...(isUAE()?[['khulasa','خلاصة القيد','Family book (Khulasat Al Qaid)',1,'.pdf,.jpg,.jpeg,.png',T('للمواطنين فقط','For UAE nationals only')]]:[]),['photo','الصورة الشخصية','Personal photo',1,'.jpg,.jpeg',T('بصيغة JPG فقط، بخلفية بيضاء','JPG only, white background')],['uni','صورة من كتاب طلب الجامعة أو البريد الإلكتروني للتدريب','Copy of the university request letter or training email',0,'.pdf,.doc,.docx,.jpg,.jpeg,.png,.ppt,.pptx','']];
+const LBL={name:['اسم المتدرب','Trainee name'],nat:['الجنسية','Nationality'],email:['البريد الإلكتروني','Email'],phone:['رقم التواصل','Contact number'],area:['مكان السكن','Place of residence'],inst:['اسم الجهة التعليمية','Educational institution'],instO:['اكتب اسم الجهة التعليمية','Write the institution name'],spec:['التخصص','Specialisation'],specO:['اكتب التخصص','Write the specialisation'],sup:['اسم المشرف الأكاديمي','Academic supervisor name'],supP:['رقم تواصل المشرف الأكاديمي','Academic supervisor’s number'],supE:['البريد الإلكتروني للمشرف الأكاديمي','Academic supervisor’s email'],start:['تاريخ بدء التدريب','Training start date'],end:['تاريخ الانتهاء','End date'],type:['نوع التدريب المطلوب','Required training type'],free:['هل الطالب متفرّغ خلال ساعات الدوام الرسمي؟','Is the student available during official working hours?'],sched:['مواعيد المحاضرات خلال فترة التدريب','Lecture times during the training period'],pledge:['الإقرار والتعهد','Pledge and undertaking']};
+const lb=k=>T(LBL[k][0],LBL[k][1]);
+const emailOK=v=>/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+const phoneOK=v=>/^(?:\+971|00971|0)?(?:5\d|[2-9])\d{7}$/.test(v.replace(/[\s-]/g,''));
+function validate(st){const f=S.f,e={},req=(k,msg)=>{if(!String(f[k]??'').trim())e[k]=msg||T('هذا الحقل مطلوب','This field is required')};
+ if(st==0){req('name');if(f.name&&f.name.trim().split(/\s+/).length<3)e.name=T('اكتب الاسم الثلاثي على الأقل','Write at least three names');req('nat',T('اختر الجنسية','Choose the nationality'));req('email');if(f.email&&!emailOK(f.email))e.email=T('اكتب بريدًا إلكترونيًا صحيحًا','Enter a valid email');req('phone');if(f.phone&&!phoneOK(f.phone))e.phone=T('اكتب رقمًا صحيحًا مثل 0501234567','Enter a valid number such as 0501234567');req('area',T('اختر منطقة السكن','Choose the area of residence'))}
+ if(st==1){req('inst',T('اختر الجهة التعليمية','Choose the institution'));if(f.inst==String(INST.length-1))req('instO');req('spec',T('اختر التخصص','Choose the specialisation'));if(f.spec==String(SPEC.length-1))req('specO');req('sup');req('supP');if(f.supP&&!phoneOK(f.supP))e.supP=T('اكتب رقمًا صحيحًا مثل 0501234567','Enter a valid number such as 0501234567');req('supE');if(f.supE&&!emailOK(f.supE))e.supE=T('اكتب بريدًا إلكترونيًا صحيحًا','Enter a valid email')}
+ if(st==2){req('start',T('اختر تاريخ البدء','Choose the start date'));req('end',T('اختر تاريخ الانتهاء','Choose the end date'));if(f.start&&f.start<TODAY)e.start=T('تاريخ البدء يجب ألا يكون في الماضي','The start date cannot be in the past');if(f.start&&f.end&&f.end<=f.start)e.end=T('تاريخ الانتهاء يجب أن يكون بعد تاريخ البدء','The end date must be after the start date');if(!(f.type||[]).length)e.type=T('اختر نوع التدريب','Choose the training type');req('free',T('اختر إجابة','Choose an answer'));if(f.free==='no')req('sched',T('اكتب أيام ومواعيد المحاضرات','Write the lecture days and times'))}
+ if(st==3){FILES().forEach(x=>{const fl=S.files[x[0]];if(x[3]&&!fl)e['f_'+x[0]]=T('أرفق الملف','Attach the file');if(fl&&fl.err)e['f_'+x[0]]=fl.err})}
+ if(st==4){if(!f.pledge)e.pledge=T('يجب الموافقة على الإقرار والتعهد قبل الإرسال','You must accept the pledge before submitting')}
+ return e}
+const fld=(k,inner,hint)=>{const er=S.errs[k];return `<div class="fld">${inner}${hint?`<span class="hint" id="h_${k}">${hint}</span>`:''}${er?`<span class="err" id="e_${k}">${esc(er)}</span>`:''}</div>`};
+const aria=k=>`${S.errs[k]?'aria-invalid="true" ':''}aria-describedby="${S.errs[k]?'e_'+k:''} h_${k}"`;
+const inp=(k,type,req=1,extra='')=>fld(k,`<label for="i_${k}">${lb(k)}${req?'<span class="req" aria-hidden="true">*</span>':''}</label><input id="i_${k}" data-k="${k}" type="${type}" value="${esc(S.f[k]||'')}" ${req?'aria-required="true"':''} ${aria(k)} ${extra}>`);
+const sel=(k,L,hint)=>fld(k,`<label for="i_${k}">${lb(k)}<span class="req" aria-hidden="true">*</span></label><select id="i_${k}" data-k="${k}" aria-required="true" ${aria(k)}>${opt(L,S.f[k],T('اختر','Choose'))}</select>`,hint);
+
+function formView(){const st=S.step,f=S.f,E=Object.keys(S.errs);
+ const body=[
+  `<div class="g g2">${inp('name','text',1,'autocomplete="name"')}${sel('nat',NAT)}</div><div class="g g2">${inp('email','email',1,'autocomplete="email" dir="ltr"')}${inp('phone','tel',1,'autocomplete="tel" dir="ltr" placeholder="05X XXX XXXX"')}</div>${sel('area',AREA,T('لتحديد أقرب مكان للتدريب حال توفّر التخصص','To choose the nearest training place where the specialisation is available'))}`,
+  `<div class="g g2">${sel('inst',INST)}${f.inst==String(INST.length-1)?inp('instO','text'):'<div></div>'}</div><div class="g g2">${sel('spec',SPEC)}${f.spec==String(SPEC.length-1)?inp('specO','text'):'<div></div>'}</div><h3 style="margin-top:6px">${T('المشرف الأكاديمي','Academic supervisor')}</h3><div class="g g3">${inp('sup','text')}${inp('supP','tel',1,'dir="ltr" placeholder="05X XXX XXXX"')}${inp('supE','email',1,'dir="ltr"')}</div>`,
+  `<div class="g g2">${inp('start','date',1,`min="${TODAY}"`)}${inp('end','date',1,`min="${f.start||TODAY}"`)}</div>
+   ${fld('type',`<fieldset style="border:0;padding:0;margin:0" ${S.errs.type?'aria-invalid="true" aria-describedby="e_type"':''}><legend class="lb" style="font-size:14px;font-weight:600;margin-bottom:6px">${lb('type')}<span class="req" aria-hidden="true">*</span></legend><div class="opts">${TYPES.map((x,i)=>`<label class="chk"><input type="checkbox" data-ty="${i}" ${(f.type||[]).includes(i)?'checked':''}><span>${T(x[0],x[1])}</span></label>`).join('')}</div></fieldset>`)}
+   ${fld('free',`<fieldset style="border:0;padding:0;margin:0" ${S.errs.free?'aria-invalid="true" aria-describedby="e_free"':''}><legend class="lb" style="font-size:14px;font-weight:600;margin-bottom:6px">${lb('free')}<span class="req" aria-hidden="true">*</span></legend><div class="opts">${[['yes','نعم، متفرّغ/ة','Yes, available'],['no','لا، لديّ مساقات جامعية مع فترة التدريب','No, I have university courses during the training period']].map(x=>`<label class="chk"><input type="radio" name="free" data-free="${x[0]}" ${f.free==x[0]?'checked':''}><span>${T(x[1],x[2])}</span></label>`).join('')}</div></fieldset>`)}
+   ${f.free=='no'?fld('sched',`<label for="i_sched">${lb('sched')}<span class="req" aria-hidden="true">*</span></label><textarea id="i_sched" data-k="sched" ${aria('sched')} placeholder="${T('مثال: الأحد والثلاثاء من 8 إلى 12 ظهرًا','Example: Sunday and Tuesday, 8 to 12')}">${esc(f.sched||'')}</textarea>`,T('حتى لا تُحتسب أيام محاضراتك غيابًا','So that your lecture days are not counted as absences')):''}`,
+  `<p style="margin:0 0 12px;color:var(--mut);font-size:14px">${T('كل ملف بحدّ أقصى 10 ميجابايت. أرفق كل وثيقة في حقلها.','Each file up to 10 MB. Attach each document in its own field.')}</p>${FILES().map(x=>{const fl=S.files[x[0]],k='f_'+x[0];return fld(k,`<span class="lb" id="l_${k}">${T(x[1],x[2])}${x[3]?'<span class="req" aria-hidden="true">*</span>':` <span class="hint">(${T('اختياري','optional')})</span>`}</span><div class="file"><span class="fn ${fl&&!fl.err?'ok':''}">${fl?esc(fl.name):T('لم يُرفق ملف','No file attached')}</span><input type="file" id="i_${k}" data-file="${x[0]}" accept="${x[4]}" aria-labelledby="l_${k}" ${S.errs[k]?`aria-invalid="true" aria-describedby="e_${k}"`:''}><label class="btn ghost" for="i_${k}">${fl?T('تغيير الملف','Change file'):T('إضافة ملف','Add file')}</label></div>`,x[5])}).join('')}`,
+  `<div class="pn" style="margin-bottom:16px"><h3>${T('مراجعة الطلب','Review your application')}</h3><div class="sum">${sumRows().map(r=>`<div><span>${r[0]}</span><b ${r[2]?'dir="ltr"':''}>${esc(r[1])}</b></div>`).join('')}</div><button type="button" class="lnk" data-go-step="0" style="margin-top:10px">${T('تعديل البيانات','Edit details')}</button></div>
+   <h3>${T('إقــرار وتعهد – التدريب العملي','Pledge and undertaking – practical training')}</h3><p style="margin:0 0 8px">${T('أتعهد بالالتزام بما يلي:','I undertake to comply with the following:')}</p><ol class="pledge">${PLEDGE.map(x=>`<li>${T(x[0],x[1])}</li>`).join('')}</ol>
+   ${fld('pledge',`<label class="chk" style="border-color:${S.errs.pledge?'var(--bad)':'var(--line)'}"><input type="checkbox" id="i_pledge" data-pl="1" ${f.pledge?'checked':''} ${S.errs.pledge?'aria-invalid="true" aria-describedby="e_pledge"':''}><span><b>${T('أقرّ وأتعهد','I acknowledge and undertake')}</b> ${T('بالالتزام بكل ما سبق، وأن البيانات والوثائق المرفقة صحيحة.','to comply with all of the above, and that the details and attached documents are correct.')}</span></label>`)}`][st];
+ return `<h1 style="font-size:24px;color:var(--pri);margin-bottom:4px">${T('طلب الالتحاق بالتدريب العملي – 2027','Practical training application – 2027')}</h1><p style="margin:0 0 16px;color:var(--mut)">${T('بلدية مدينة العين · الحقول المعلَّمة بـ','Al Ain City Municipality · fields marked')} <span class="req">*</span> ${T('مطلوبة','are required')}</p>
+ <ol class="stp" aria-label="${T('خطوات الطلب','Application steps')}">${STEPS.map((x,n)=>`<li class="${n<st?'done':n==st?'on':''}" ${n==st?'aria-current="step"':''}><b>${n<st?'✓':n+1}</b><span>${T(x[0],x[1])}</span></li>`).join('')}</ol>
+ <form id="apf" class="pn" novalidate><h2 id="stH" tabindex="-1">${T(STEPS[st][0],STEPS[st][1])}</h2>
+ ${E.length?`<div class="esum" role="alert"><h3>${T('يرجى تصحيح ما يلي:','Please correct the following:')}</h3><ul>${E.map(k=>`<li><a href="#" data-fx="${k}">${esc(S.errs[k])}</a></li>`).join('')}</ul></div>`:''}
+ ${body}<div class="nav">${st?`<button type="button" class="btn ghost" data-back="1">${T('السابق','Back')}</button>`:'<span></span>'}<button class="btn">${st==4?T('إرسال الطلب','Submit application'):T('التالي','Next')}</button></div></form>
+ <p style="font-size:13px;color:var(--mut);margin-top:12px">${T('تُحفظ بياناتك ووثائقك في نظام أكاديمية التدريب البلدي، ولا تُشارك خارج البلدية.','Your details and documents are kept in the Municipal Training Academy system and are not shared outside the municipality.')}</p>`}
+function sumRows(){const f=S.f,L=(A,i)=>i===''||i==null?'—':T(A[i][0],A[i][1]);return [[lb('name'),f.name],[lb('nat'),L(NAT,f.nat)],[lb('email'),f.email,1],[lb('phone'),f.phone,1],[lb('area'),L(AREA,f.area)],[lb('inst'),f.inst==String(INST.length-1)?f.instO:L(INST,f.inst)],[lb('spec'),f.spec==String(SPEC.length-1)?f.specO:L(SPEC,f.spec)],[lb('sup'),f.sup],[lb('supP'),f.supP,1],[lb('supE'),f.supE,1],[lb('start'),fmtD(f.start)],[lb('end'),fmtD(f.end)],[lb('type'),(f.type||[]).map(i=>T(TYPES[i][0],TYPES[i][1])).join('، ')||'—'],[lb('free'),f.free=='yes'?T('نعم، متفرّغ/ة','Yes, available'):f.free=='no'?T('لا، لديّ مساقات','No, has courses'):'—'],[T('المرفقات','Attachments'),Object.values(S.files).filter(x=>!x.err).length+' '+T('ملفات','files')]]}
+
+/* ---------- stored applications (demo) ---------- */
+const DEMO=[{ref:'PT-2027-0102',email:'mariam.alshamsi@uaeu.ac.ae',name:['مريم سالم الشامسي','Maryam Salem Al Shamsi'],inst:0,spec:0,start:'2027-01-05',end:'2027-02-25',sub:'2026-12-02',st:'acc',place:['إدارة الطرق والبنية التحتية · المبنى الرئيسي للبلدية','Roads & Infrastructure Department · Main municipality building']},
+ {ref:'PT-2027-0097',email:'h.alkaabi@hct.ac.ae',name:['حمد علي الكعبي','Hamad Ali Al Kaabi'],inst:3,spec:6,start:'2027-01-12',end:'2027-03-04',sub:'2026-12-01',st:'miss',miss:['صورة جواز السفر غير واضحة','The passport copy is not clear']}];
+const apps=()=>{let a=[];try{a=JSON.parse(localStorage.getItem('pt-apps')||'[]')}catch(e){}return a};
+const saveApp=a=>{try{const L=apps();L.unshift(a);localStorage.setItem('pt-apps',JSON.stringify(L.slice(0,20)))}catch(e){}};
+const findApp=(r,e)=>[...apps(),...DEMO].find(a=>a.ref.toUpperCase()==r.trim().toUpperCase()&&a.email.toLowerCase()==e.trim().toLowerCase());
+const OTP='205731';
+
+/* ---------- views ---------- */
+const V={};
+V.home=()=>`<section class="hero"><span class="yr">2027</span><h1>${T('التدريب العملي في بلدية مدينة العين','Practical training at Al Ain City Municipality')}</h1><p>${T('لطلبة الجامعات والكليات الذين يحتاجون تدريبًا عمليًا ضمن متطلبات التخرج. قدّم طلبك هنا، وتابع حالته برقم الطلب.','For university and college students who need practical training as a graduation requirement. Apply here and follow your application with its reference number.')}</p><div class="acts"><a class="btn lt" href="#apply">${T('تقديم طلب جديد','New application')}</a><a class="btn ol" href="#track">${T('متابعة طلب','Track an application')}</a></div></section>
+<div class="g g3" style="margin-bottom:16px"><div class="pn"><h2>${T('خطوات الطلب','How it works')}</h2><ol class="steps">${[['تقديم الطلب ورفع الوثائق','Submit the application and documents'],['مراجعة أكاديمية التدريب البلدي','Review by the Municipal Training Academy'],['تحديد مكان التدريب حسب التخصص والسكن','Training place set by specialisation and residence'],['إشعار القبول وموعد البدء','Acceptance notice and start date']].map((x,n)=>`<li><b>${n+1}</b><span>${T(x[0],x[1])}</span></li>`).join('')}</ol></div>
+<div class="pn"><h2>${T('جهّز هذه الوثائق','Prepare these documents')}</h2><ul class="ul">${[['وثيقة التعارف المرسلة عبر الإيميل','The introduction letter sent by email'],['صورة جواز السفر','Passport copy'],['بطاقة الهوية الإماراتية','Emirates ID'],['خلاصة القيد (للمواطنين)','Family book (UAE nationals)'],['صورة شخصية بصيغة JPG','Personal photo in JPG'],['كتاب طلب الجامعة (اختياري)','University request letter (optional)']].map(x=>`<li>${T(x[0],x[1])}</li>`).join('')}</ul></div>
+<div class="pn"><h2>${T('معلومات مهمة','Good to know')}</h2><ul class="ul">${[['يُسجَّل الحضور والانصراف يوميًا عند الأمن بالاسم ورقم الطلب.','Attendance is recorded daily at Security by name and reference number.'],['من لديه محاضرات خلال الفترة يذكر مواعيدها في الطلب.','If you have lectures during the period, list their times in the application.'],['عند إتمام التدريب تصلك شهادة الإتمام وشهادة الشكر على بريدك.','When you complete the training, you receive the completion and thank-you certificates by email.'],['الالتحاق بالتدريب لا يُلزم الدائرة بالتوظيف.','Joining the training does not oblige the department to employ you.']].map(x=>`<li>${T(x[0],x[1])}</li>`).join('')}</ul></div></div>`;
+V.apply=()=>formView();
+V.done=()=>{const a=S.last;return `<div class="pn" style="max-width:620px;margin:0 auto;text-align:center"><div class="ok-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div><h1 style="font-size:22px;color:var(--pri)">${T('استلمنا طلبك','We received your application')}</h1><p style="color:var(--mut);margin:6px 0 0">${T('احتفظ برقم الطلب، فستحتاجه للمتابعة ولتسجيل الحضور عند الأمن.','Keep your reference number: you need it to follow up and to sign in at Security.')}</p><div class="ref" id="refN">${a?a.ref:''}</div><div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap"><button class="btn ghost" data-copy="1">${T('نسخ رقم الطلب','Copy reference number')}</button><a class="btn" href="#track">${T('متابعة الطلب','Track the application')}</a></div><p style="font-size:13.5px;color:var(--mut);margin:14px 0 0">${T('أرسلنا تأكيدًا إلى','We sent a confirmation to')} <b dir="ltr">${a?esc(a.email):''}</b>${T('، ونسخة إلى مشرفك الأكاديمي (توضيحي).',', with a copy to your academic supervisor (illustrative).')}</p></div>`};
+V.track=()=>{const t=S.tr;if(t.app)return statusView(t.app);
+ return `<div class="pn" style="max-width:520px;margin:0 auto"><h1 style="font-size:22px;color:var(--pri);margin-bottom:6px">${T('متابعة طلب التدريب العملي','Track a practical training application')}</h1><p style="color:var(--mut);margin:0 0 14px">${t.otp?T('أرسلنا رمز تحقق من 6 أرقام إلى بريدك.','We sent a 6-digit verification code to your email.'):T('اكتب رقم الطلب والبريد الإلكتروني المستخدم في التقديم.','Enter the reference number and the email used in the application.')}</p>
+ <form id="trf" novalidate>${t.otp?`<div class="fld"><label for="t_o">${T('رمز التحقق','Verification code')}</label><input id="t_o" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="7" placeholder="000000" style="direction:ltr;text-align:center;letter-spacing:.25em;font-size:18px"></div>`:`<div class="fld"><label for="t_r">${T('رقم الطلب','Reference number')}</label><input id="t_r" type="text" dir="ltr" placeholder="PT-2027-0000" value="${esc(t.ref||'')}"></div><div class="fld"><label for="t_e">${T('البريد الإلكتروني','Email')}</label><input id="t_e" type="email" dir="ltr" autocomplete="email" value="${esc(t.email||'')}"></div>`}
+ <p id="trErr" role="alert" class="ierr" ${t.err?'':'hidden'}>${esc(t.err||'')}</p><button class="btn" style="width:100%">${t.otp?T('عرض الطلب','View application'):T('متابعة','Continue')}</button>
+ ${t.otp?`<div style="display:flex;justify-content:space-between;margin-top:12px;flex-wrap:wrap;gap:8px"><button type="button" class="lnk" data-resend="1">${T('إعادة إرسال الرمز','Resend code')}</button><button type="button" class="lnk" data-trback="1">${T('تغيير البيانات','Change details')}</button></div>`:''}</form></div>`};
+function statusView(a){const nm=Array.isArray(a.name)?T(a.name[0],a.name[1]):a.name,inst=a.instO||(a.inst!=null&&a.inst!==''?T(INST[a.inst][0],INST[a.inst][1]):'—'),spec=a.specO||(a.spec!=null&&a.spec!==''?T(SPEC[a.spec][0],SPEC[a.spec][1]):'—');
+ const st=a.st,ch={review:['قيد المراجعة','Under review','warn'],miss:['مطلوب استكمال وثائق','Documents required','bad'],acc:['مقبول','Accepted','ok']}[st];
+ const steps=[['استلام الطلب','Application received',fmtD(a.sub)],['مراجعة أكاديمية التدريب البلدي','Review by the Academy',st=='review'?T('جارية · خلال 5 أيام عمل','In progress · within 5 working days'):st=='miss'?T('بانتظار وثائقك','Waiting for your documents'):T('اكتملت','Completed')],['تحديد مكان التدريب','Training place',st=='acc'?T(a.place[0],a.place[1]):'—'],['القبول وموعد البدء','Acceptance and start date',st=='acc'?fmtD(a.start):'—']];
+ const cls=n=>st=='acc'?'done':n==0?'done':n==1?(st=='miss'?'bad':'cur'):'';
+ return `<div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;margin-bottom:14px"><div><h1 style="font-size:22px;color:var(--pri)">${esc(nm)}</h1><p style="margin:2px 0 0;color:var(--mut)"><span dir="ltr">${a.ref}</span> · ${esc(inst)} · ${esc(spec)}</p></div><div style="display:flex;gap:8px;align-items:center"><span class="chip ${ch[2]}">${T(ch[0],ch[1])}</span><button class="btn ghost" data-trout="1">${T('خروج','Sign out')}</button></div></div>
+ ${st=='miss'?`<div class="note bad" style="margin-bottom:14px"><b>${T('مطلوب منك:','Action needed:')}</b> ${T(a.miss[0],a.miss[1])}. ${T('أرفق نسخة أوضح ليُستكمل طلبك.','Attach a clearer copy to complete your application.')}<div class="file" style="margin-top:10px;background:var(--sf)"><span class="fn" id="reFn">${T('لم يُرفق ملف','No file attached')}</span><input type="file" id="reUp" accept=".pdf,.jpg,.jpeg,.png" aria-label="${T('إرفاق صورة جواز السفر','Attach passport copy')}"><label class="btn ghost" for="reUp">${T('إضافة ملف','Add file')}</label><button class="btn" data-resub="1">${T('إرسال','Send')}</button></div></div>`:''}
+ ${st=='acc'?`<div class="note gold" style="margin-bottom:14px"><b>${T('موعد البدء:','Start:')}</b> ${fmtD(a.start)} ${T('الساعة 7:30 صباحًا. راجع مكتب الأمن عند المدخل الرئيسي بالاسم ورقم الطلب لتسجيل الحضور، ثم توجّه إلى','at 7:30 am. Go to the Security desk at the main entrance with your name and reference number to sign in, then go to')} ${T(a.place[0],a.place[1])}.</div>`:''}
+ <div class="g g2" style="align-items:start"><div class="pn"><h2>${T('حالة الطلب','Application status')}</h2><ol class="tl">${steps.map((s,n)=>`<li class="${cls(n)}"><i aria-hidden="true">${cls(n)=='done'?'✓':cls(n)=='bad'?'!':n+1}</i><div><strong>${T(s[0],s[1])}</strong><small>${s[2]}</small></div></li>`).join('')}</ol></div>
+ <div class="pn"><h2>${T('بيانات الطلب','Application details')}</h2><div class="sum" style="grid-template-columns:minmax(0,1fr)">${[[T('رقم الطلب','Reference'),a.ref],[T('تاريخ التقديم','Submitted'),fmtD(a.sub)],[lb('start'),fmtD(a.start)],[lb('end'),fmtD(a.end)],[T('البريد','Email'),a.email]].map(r=>`<div><span>${r[0]}</span><b dir="auto">${esc(r[1])}</b></div>`).join('')}</div><p style="font-size:13px;color:var(--mut);margin:12px 0 0">${T('عند إتمام التدريب بحضور 80% فأكثر وتقييم القسم، تصلك شهادة الإتمام وشهادة الشكر على بريدك.','When you complete the training with 80% attendance or more and the department’s evaluation, you receive the completion and thank-you certificates by email.')}</p></div></div>`}
+
+/* ---------- render ---------- */
+function render(){let v=(location.hash||'#home').slice(1);if(!V[v])v='home';if(v=='done'&&!S.last)v='home';S.view=v;
+ const en=S.lang=='en';document.documentElement.lang=en?'en':'ar';document.documentElement.dir=en?'ltr':'rtl';
+ document.title=T('طلب الالتحاق بالتدريب العملي · بلدية مدينة العين','Practical training application · Al Ain City Municipality');
+ $('#brandN').textContent=T('أكاديمية التدريب البلدي','Municipal Training Academy');$('#brandS').textContent=en?'أكاديمية التدريب البلدي':'Municipal Training Academy';
+ $('#muniImg').alt=T('دائرة البلديات والنقل - بلدية مدينة العين','Department of Municipalities and Transport - Al Ain City Municipality');
+ $('#demoBar').textContent=T('نسخة توضيحية للعرض، وكل الأسماء والأرقام فيها بيانات تجريبية','Demo version: all names and numbers are sample data');
+ $('#foot').textContent=T('أكاديمية التدريب البلدي · بلدية مدينة العين · 2027','Municipal Training Academy · Al Ain City Municipality · 2027');
+ const dk=document.documentElement.dataset.mta=='dark';
+ $('#langBtn').innerHTML=`<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><span>${en?'العربية':'English'}</span>`;$('#langBtn').setAttribute('lang',en?'ar':'en');
+ $('#themeBtn').innerHTML=dk?`<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/></svg><span class="tl2">${T('الوضع الفاتح','Light mode')}</span>`:`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg><span class="tl2">${T('الوضع الداكن','Dark mode')}</span>`;
+ $('#main').innerHTML=V[v]()}
+const go=h=>{if(location.hash=='#'+h)render();else location.hash=h};
+window.addEventListener('hashchange',()=>{if(S.view=='track'&&location.hash!='#track')S.tr={};render();window.scrollTo(0,0)});
+
+/* ---------- events ---------- */
+document.addEventListener('input',e=>{const k=e.target.dataset.k;if(k){S.f[k]=e.target.value;if(S.errs[k]){delete S.errs[k];e.target.removeAttribute('aria-invalid');const m=document.getElementById('e_'+k);if(m)m.remove()}}});
+document.addEventListener('change',e=>{const t=e.target,d=t.dataset;
+ if(d.k&&t.tagName=='SELECT'){S.f[d.k]=t.value;delete S.errs[d.k];if(['inst','spec','nat'].includes(d.k))render();return}
+ if(d.k=='start'){S.f.start=t.value;render();return}
+ if(d.ty!=null){const L=S.f.type||(S.f.type=[]),i=+d.ty;t.checked?L.includes(i)||L.push(i):L.splice(L.indexOf(i),1);delete S.errs.type;return}
+ if(d.free){S.f.free=d.free;delete S.errs.free;delete S.errs.sched;render();return}
+ if(d.pl){S.f.pledge=t.checked;if(t.checked)delete S.errs.pledge;return}
+ if(d.file){const fl=t.files[0],k=d.file,x=FILES().find(y=>y[0]==k);if(!fl)return;const ext=fl.name.split('.').pop().toLowerCase(),okx=x[4].split(',').map(s=>s.slice(1));
+  S.files[k]={name:fl.name,err:fl.size>10*1024*1024?T('حجم الملف أكبر من 10 ميجابايت','The file is larger than 10 MB'):!okx.includes(ext)?(k=='photo'?T('الصورة الشخصية بصيغة JPG فقط','The personal photo must be JPG'):T('صيغة الملف غير مدعومة','Unsupported file type')):''};
+  if(S.files[k].err)S.errs['f_'+k]=S.files[k].err;else delete S.errs['f_'+k];render();setTimeout(()=>{const n=document.getElementById('i_f_'+k);n&&n.focus()},0);return}
+ if(t.id=='reUp'&&t.files[0]){$('#reFn').textContent=t.files[0].name;$('#reFn').classList.add('ok')}});
+document.addEventListener('click',e=>{const b=e.target.closest('button,a[data-fx]');if(!b)return;const d=b.dataset;
+ if(b.id=='langBtn'){S.lang=S.lang=='en'?'ar':'en';try{localStorage.setItem('mta-lang',S.lang)}catch(x){}if(Object.keys(S.errs).length)S.errs=validate(S.step);render();return}
+ if(b.id=='themeBtn'){const m=document.documentElement.dataset.mta=='dark'?'light':'dark';document.documentElement.dataset.mta=m;try{localStorage.setItem('mta-mode',m)}catch(x){}render();return}
+ if(d.fx){e.preventDefault();const k=d.fx,el=document.getElementById('i_'+k)||document.querySelector(k=='type'?'[data-ty]':k=='free'?'[data-free]':'#i_'+k);el&&el.focus();return}
+ if(d.back){S.errs={};S.step--;render();$('#stH').focus();return}
+ if(d.goStep!=null){S.errs={};S.step=+d.goStep;render();$('#stH').focus();return}
+ if(d.copy){const r=S.last&&S.last.ref;try{navigator.clipboard.writeText(r)}catch(x){}toast(T('نُسخ رقم الطلب','Reference number copied'));return}
+ if(d.resend){toast(T('أُعيد إرسال رمز التحقق','The verification code was resent'));return}
+ if(d.trback){S.tr={ref:S.tr.ref,email:S.tr.email};render();return}
+ if(d.trout){S.tr={};render();return}
+ if(d.resub){if(!$('#reUp').files[0]){toast(T('أرفق الملف أولًا','Attach the file first'));return}S.tr.app.st='review';render();toast(T('أُرسل الملف، وعاد طلبك إلى المراجعة','The file was sent, and your application is back under review'));return}});
+document.addEventListener('submit',e=>{e.preventDefault();
+ if(e.target.id=='apf'){const er=validate(S.step);S.errs=er;if(Object.keys(er).length){render();const s=document.querySelector('.esum');s&&s.focus&&(s.tabIndex=-1,s.focus());return}
+  if(S.step<4){S.step++;render();$('#stH').focus();window.scrollTo(0,0);return}
+  const n=148+apps().length,f=S.f,a={ref:'PT-2027-'+String(n).padStart(4,'0'),email:f.email.trim(),name:f.name.trim(),inst:f.inst,instO:f.inst==String(INST.length-1)?f.instO:'',spec:f.spec,specO:f.spec==String(SPEC.length-1)?f.specO:'',start:f.start,end:f.end,sub:TODAY,st:'review'};
+  saveApp(a);S.last=a;S.f={};S.files={};S.step=0;go('done');return}
+ if(e.target.id=='trf'){const t=S.tr;if(!t.otp){const r=$('#t_r').value,em=$('#t_e').value;t.ref=r;t.email=em;if(!r.trim()||!em.trim()){t.err=T('اكتب رقم الطلب والبريد الإلكتروني.','Enter the reference number and email.');return render()}const a=findApp(r,em);if(!a){t.err=T('لم نجد طلبًا بهذا الرقم وهذا البريد.','No application matches this number and email.');return render()}t.err='';t.otp=1;t.cand=a;render();toast(T('أُرسل رمز التحقق إلى بريدك','A verification code was sent to your email'));setTimeout(()=>$('#t_o')&&$('#t_o').focus(),0);return}
+  if($('#t_o').value.replace(/\s/g,'')!=OTP){t.err=T('رمز التحقق غير صحيح.','The verification code is incorrect.');render();return}t.err='';t.app=t.cand;render();return}});
+render();
+</script>
+</body>
+</html>
