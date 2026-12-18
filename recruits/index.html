@@ -285,7 +285,8 @@ const go=h=>{if(location.hash=='#'+h)render();else location.hash=h};
 window.addEventListener('hashchange',()=>{render();window.scrollTo(0,0)});
 setInterval(()=>{const c=$('#clk');if(c)c.textContent=dubTime(1)},1000);
 /* ---------- CSV ---------- */
-function csv(name,rows){const s='\ufeff'+rows.map(r=>r.map(v=>`"${String(v??'').replace(/"/g,'""')}"`).join(',')).join('\r\n');try{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([s],{type:'text/csv;charset=utf-8'}));a.download=name;document.body.appendChild(a);a.click();a.remove()}catch(e){}toast(T('نُزّل الملف ','Downloaded ')+name)}
+let DL=null;try{if(window.claude&&typeof window.claude.use=='function')window.claude.use('downloads').then(d=>{DL=d}).catch(()=>{})}catch(e){}
+async function csv(name,rows){const s='\ufeff'+rows.map(r=>r.map(v=>`"${String(v??'').replace(/"/g,'""')}"`).join(',')).join('\r\n');if(DL){try{await DL.save({filename:name,data:s});toast(T('نُزّل الملف ','Downloaded ')+name)}catch(e){toast(e&&e.code=='declined'?T('أُلغي التنزيل','Download cancelled'):T('التنزيل غير متاح في هذا العرض','Download is not available in this view'))}return}try{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([s],{type:'text/csv;charset=utf-8'}));a.download=name;document.body.appendChild(a);a.click();a.remove()}catch(e){}toast(T('نُزّل الملف ','Downloaded ')+name)}
 /* ---------- events ---------- */
 document.addEventListener('input',e=>{const k=e.target.dataset.k;if(k&&S.f){S.f[k]=e.target.value;if(S.errs[k]){delete S.errs[k];e.target.removeAttribute('aria-invalid');const m=document.getElementById('e_'+k);m&&m.remove()}}
  if(e.target.id=='fq'){S.q=e.target.value;const p=e.target.selectionStart;render();const n=$('#fq');n.focus();try{n.setSelectionRange(p,p)}catch(x){}}});
