@@ -30,3 +30,9 @@ Commit and push to `main`; GitHub Pages republishes within a few minutes.
 https://itb14.github.io/municipal-training-academy/practical/
 
 المصدر: `source/practical_src.html`
+
+
+## مجندو الخدمة البديلة (رابط منفصل)
+https://itb14.github.io/municipal-training-academy/recruits/
+
+المصدر: `source/recruits_src.html` · البناء: `python3 source/build_recruits.py`
